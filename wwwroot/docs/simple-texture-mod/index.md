@@ -4,23 +4,31 @@ I've been creating mods for Tears of the Kingdom (**TOTK**) since it first launc
 
 ## Requirements
 
-1. Legally acquired [RomFS dump](https://tkvsc.dev/docs/game-dump-guide/index.html) of TOTK
+1. Legally acquired [RomFS dump](https://tkvsc.dev/docs/game-dump-guide/index.html) of the game
 2. [Visual Studio Code](https://code.visualstudio.com/download) (VS Code)
 3. [TKVSC](https://tkvsc.dev/docs/setup-guide/index.html)
-4. [TKVSC TKMM-CLI Addon](https://github.com/TKVSC-Team/tkvsc-addons/releases/latest)
+4. Relevant TKVSC Addons based on your game:
+    
+    4a. TOTK: [TKVSC TKMM-CLI Addon](https://github.com/TKVSC-Team/tkvsc-addons/releases/latest)
 
-In this guide, we will create a mod that changes the texture of the Champion's Leathers to match the color palette of the Ancient Sage fabrics.
+    4b. OOT: [TKVSC OOTNS2 Addon](https://gamebanana.com/tools/24818)
 
-If you already know the texture you want to modify, you can skip to Step 2.
+
+In this guide, we will go through the process of creating a mod that edits the colors of the tunics worn by the Kokiri. To start, create a new project.
+
 
 ## Steps
 
 ### 1. Locate the Texture
 
- [Data Spreadsheet for Tears of the Kingdom](https://docs.google.com/spreadsheets/d/1fBvQ17WHP3ASgtO8ode_rf1g4DfEHErMrHwwLppNTJM/edit). Since we're modifying the attributes of armor pieces, navigate to the Armor tab. Once you locate the pieces of the Hylian set in the list, scroll to the right until you find the `ActorName` column. For the Hylian Hood, Hylian Tunic, and Hylian Trousers, the `ActorName` will be `Armor_001_Head`, `Armor_001_Upper`, and `Armor_001_Lower` respectively.\
-<img src="https://raw.githubusercontent.com/TKVSC-Team/totk-vscode/refs/heads/main/docs/tutorials/mod_simpleattribute/attribute_DataSheet.png" alt="A screenshot of the TOTK Data Spreadsheet, focusing on the Armor tab with the Hylian Hood, Hylian Tunic, and Hylian Trousers visible. The ActorName column is shown as Column BB." width="70%"/>
+This step is a comprehensive guide on locating textures. If you already know which texture you need to modify, add it to the active project and skip to Step 2.
 
-*If you want to edit an attribute for an actor that doesn't fall into any of the specialized tabs, you can go to the tab with `MasterList` in its name for a list of every actor in the game. The first column contains the English-localized name of the actor, which is what displays ingame when the actor's name needs to appear somewhere, such as hovering over an item in the inventory.* 
+
+In `\Pack\Actor\`, there are many files ending in `.pack.zs`. These are actor packs. They contain lots of information on . Generally speaking, they are named quite logically. Browse until you find the actor that 
+
+When you've found the correct actor, click its name it to view the files inside of it. Open `\Component\ModelInfo`, then select the file inside of there. Its contents should look something like this:
+
+<img src=https://raw.githubusercontent.com/BladesawStudios/tkvsc-team-wiki/refs/heads/main/wwwroot/docs/simple-texture-mod/mod_simpletexture_ModelInfo.png alt="A screenshot of the ModelInfo parameter file for Npc_Kokiri_MC_001" width="70%"/>
 
 ### 2. Modify the Attribute
 
