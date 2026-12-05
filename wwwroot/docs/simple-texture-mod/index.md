@@ -28,7 +28,22 @@ In `\Pack\Actor\`, there are many files ending in `.pack.zs`. These are actor pa
 
 When you've found the correct actor, click its name it to view the files inside of it. Open `\Component\ModelInfo`, then select the file inside of there. Its contents should look something like this:
 
-<img src=https://raw.githubusercontent.com/BladesawStudios/tkvsc-team-wiki/refs/heads/main/wwwroot/docs/simple-texture-mod/mod_simpletexture_ModelInfo.png alt="A screenshot of the ModelInfo parameter file for Npc_Kokiri_MC_001" width="70%"/>
+<img src=https://raw.githubusercontent.com/BladesawStudios/tkvsc-team-wiki/refs/heads/main/wwwroot/docs/simple-texture-mod/mod_simpletexture_OOT_ModelInfo.png alt="A screenshot of the ModelInfo parameter file for Npc_Kokiri_MC_001" width="70%"/>
+
+Some actors may have additional lines in this file, but the important two are `ModelProjectName` and `FmdbName`. Together, these tell you the filename of the model. Navigate to the `Model` folder in your game dump, and locate the file that matches this name convention based on the `ModelInfo` file you have open: 
+
+`ModelProjectName.FmdbName.bfres.zs`.
+
+Select the model name to open TKVSC's BFRES window:
+
+<img src=https://raw.githubusercontent.com/BladesawStudios/tkvsc-team-wiki/refs/heads/main/wwwroot/docs/simple-texture-mod/mod_simpletexture_OOT_ModelPath.png alt="A screenshot of the Model file within TKVSC's file browser" width="70%"/>
+
+<img src=https://raw.githubusercontent.com/BladesawStudios/tkvsc-team-wiki/refs/heads/main/wwwroot/docs/simple-texture-mod/mod_simpletexture_OOT_BfresWindow.png alt="A screenshot of the Model file within TKVSC's file browser" width="70%"/>
+
+
+Select a shape from the `Shapes` list to highlight it in the viewport. When you determine the shape that uses the texture you want to edit, take note of the `Material` entry listed in the table below the `Shapes` list. For this example, I will be looking at `Mt_Cloth`. Once you know which materials are relevant to your mod, move to the Textures tab. By default, textures are grouped by their material, and those materials are sorted alphabetically. Locate each texture, then right click them and choose `Add to Active Project`.
+
+<img src=https://raw.githubusercontent.com/BladesawStudios/tkvsc-team-wiki/refs/heads/main/wwwroot/docs/simple-texture-mod/mod_simpletexture_OOT_TextureList.png alt="A screenshot of the Textures tab of the BFRES viewer in TKVSC" width="70%"/>
 
 ### 2. Modify the Attribute
 
