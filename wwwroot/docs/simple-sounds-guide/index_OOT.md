@@ -25,7 +25,7 @@ Within the Project, navigate to and select your `.bars` file. You should be pres
 
 <img src=https://raw.githubusercontent.com/BladesawStudios/tkvsc-team-wiki/refs/heads/main/wwwroot/docs/simple-sounds-guide/mod_simplesound_BarsView.png alt="A screenshot of TKVSC's Bars viewer" width="80%"/>
 
-As you can see, each audio entry has 3 buttons. `Full` and `Prefetch` switch between previewing the prefetch audio and the full audio file, and `Replace` replaces the audio. Once you've located the specific audio file you want to replace (typically by listening to it), choose `Replace` and select the file you wish to replace it with. The following audio filetypes can be chosen:
+As you can see, each audio entry has 3-4 buttons. `Full` and `Prefetch` switch between previewing the prefetch audio and the full audio file, and `Replace` replaces the audio. Once you've located the specific audio file you want to replace (typically by listening to it), choose `Replace` and select the file you wish to replace it with. The following audio filetypes can be chosen:
 
 * `.wav`
 * `.bwav`
