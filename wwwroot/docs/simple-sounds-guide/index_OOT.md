@@ -55,7 +55,6 @@ Within here, you have a variety of options for managing the loop points within a
 
 Once you're done in the loop editor, select `Use these loop points`, or `Use no loop` if your audio does not loop.
 
-
 After saving in the loop editor (or choosing a file if you did not choose to use the loop editor), the `.bars` file is automatically rewritten, including the prefetch audio. The loose `.bwav`, if present in the original game, is automatically pulled in from the Game Dump and edited.
 
 ### 3. Resource Size Table (RESTBL)
