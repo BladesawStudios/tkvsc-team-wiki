@@ -6,7 +6,7 @@ It is assumed in this tutorial that you already have a modded Nintendo Switch sy
 
 ## Dumping Firmware and Keys
 #### Dumping `prod.keys` and `title.keys`:
-1. Download [Lockpick_RCM.bin](https://github.com/impeeza/Lockpick_RCMDecScots/releases/latest/download/Lockpick_RCM.bin)
+1. Download [Lockpick_RCM.bin](https://github.com/Kofysh/Lockpick_RCM/releases/latest/download/Lockpick_RCM.bin)
 2. Put your Modded Switch into RCM and use [TegraRCM GUI](https://github.com/eliboa/TegraRcmGUI/releases) to inject the Lockpick_RCM.bin payload
     * Navigate the menu using Volume Up to move up, Volume Down to move down, and Power to select
 3. Select `Dump From Emunand`
