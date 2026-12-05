@@ -35,9 +35,9 @@ When you've found the correct actor, click its name it to view the files inside 
 
 Some actors may have additional lines in this file, but the important two are `ModelProjectName` and `FmdbName`. Together, these tell you the filename of the model. Navigate to the `Model` folder in your game dump, and locate the file that matches this name convention based on the `ModelInfo` file you have open: 
 
-`ModelProjectName.FmdbName.bfres.zs`.
+`ModelProjectName.FmdbName.bfres`
 
-Select the model name to open TKVSC's BFRES window:
+Note that there may be an additional extension at the end of the filename, such as `.zs` or `.mc`, depending on whether or not you've already decompressed the files. Select the model name to open TKVSC's BFRES window:
 
 <img src=https://raw.githubusercontent.com/BladesawStudios/tkvsc-team-wiki/refs/heads/main/wwwroot/docs/simple-texture-mod/mod_simpletexture_OOT_ModelPath.png alt="A screenshot of the Model file within TKVSC's file browser" width="70%"/>
 
@@ -52,11 +52,11 @@ Select a shape from the `Shapes` list to highlight it in the viewport. When you 
 
 Return to the `Your Projects` tab, and navigate to the texture(s) you just added to the active project. Select one of them, and you should see a window resembling the one below:
 
-<img src=https://raw.githubusercontent.com/BladesawStudios/tkvsc-team-wiki/refs/heads/main/wwwroot/docs/simple-texture-mod/mod_simpletexture_OOT_TextureWindow_01.png alt="A screenshot of the Texture Editor in TKVSC, before replacing the texture" width="70%"/>
+<img src="https://raw.githubusercontent.com/BladesawStudios/tkvsc-team-wiki/refs/heads/main/wwwroot/docs/simple-texture-mod/mod_simpletexture_OOT_TextureWindow_01.png" alt="A screenshot of the Texture Editor in TKVSC, before replacing the texture" width="70%"/>
 
 Note that the default preview size for textures is 256x256, however you can expand or revert this preview using the button in the top-left of the editor. If you'd like to make edits to the original texture, choose `Export Texture`. DDS is the required format for reimporting textures, it's recommended to use [NVIDIA Texture Tools](https://developer.nvidia.com/texture-tools-exporter) or a similar program to convert into this filetype. Ensure that when encoding the DDS, you use the same format as the `Format` field in the `Image Info` section of TKVSC's texture viewer. Once you've ready to replace the texture, choose `Import Texture`. The texture preview will update in real time once you've chosen the image to replace the texture with:
 
-<img src=https://raw.githubusercontent.com/BladesawStudios/tkvsc-team-wiki/refs/heads/main/wwwroot/docs/simple-texture-mod/mod_simpletexture_OOT_TextureWindow_02.png alt="A screenshot of the Texture Editor in TKVSC, after replacing the texture" width="70%"/>
+<img src="https://raw.githubusercontent.com/BladesawStudios/tkvsc-team-wiki/refs/heads/main/wwwroot/docs/simple-texture-mod/mod_simpletexture_OOT_TextureWindow_02.png" alt="A screenshot of the Texture Editor in TKVSC, after replacing the texture" width="70%"/>
 
 ### 3. Resource Size Table
 Follow the [RESTBL Calculator Guide](https://gamebanana.com/tuts/20486) to generate a Resource Size Table for your mod.
