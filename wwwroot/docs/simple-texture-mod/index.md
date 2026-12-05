@@ -26,7 +26,7 @@ In `\Pack\Actor\`, there are many files ending in `.pack.zs`. These are actor pa
 
 When you've found the correct actor, click its name it to view the files inside of it. Open `\Component\ModelInfo`, then select the file inside of there. Its contents should look something like this:
 
-<img src=https://raw.githubusercontent.com/BladesawStudios/tkvsc-team-wiki/refs/heads/main/wwwroot/docs/simple-texture-mod/mod_simpletexture_ModelInfo.png alt="A screenshot of the ModelInfo parameter file for Npc_Kokiri_MC_001" width="70%"/>
+<img src=https://raw.githubusercontent.com/BladesawStudios/tkvsc-team-wiki/refs/heads/main/wwwroot/docs/simple-texture-mod/mod_simpletexture_ModelInfo.png alt="A screenshot of the ModelInfo parameter file for Accessory_Battery" width="70%"/>
 
 Some actors may have additional lines in this file, but the important two are `ModelProjectName` and `FmdbName`. Together, these tell you the filename of the model. Navigate to the `Model` folder in your game dump, and locate the file that matches this name convention based on the `ModelInfo` file you have open: 
 
@@ -56,6 +56,11 @@ Note that the default preview size for textures is 256x256, however you can expa
 If you'd like to preview your modified texture on its model before testing it ingame, you can add the model to the same project as the custom texture. Then, from the `Your Projects` open the model to see your changes:
 
 <img src=https://raw.githubusercontent.com/BladesawStudios/tkvsc-team-wiki/refs/heads/main/wwwroot/docs/simple-texture-mod/mod_simpletexture_PreviewModified.png alt="BFRES viewer with the modified texture shown on the model" width="70%"/>
+
+Congratulations, your mod is now ready to test! Once you've confirmed your mod works ingame, share it on GameBanana!
+
+<img src=https://raw.githubusercontent.com/BladesawStudios/tkvsc-team-wiki/refs/heads/main/wwwroot/docs/simple-texture-mod/mod_simpletexture_Ingame.png alt="An ingame screenshot of the Dark Battery Cell mod" width="70%"/>
+
 
 ### 3. Package Mod for Distribution
 Click on the `.tkproj` file in your Project folder and fill in the fields with the relevant information on your mod. For a detailed explanation on the purpose of each field, please see the [TKMM Wiki](https://tkmm.org/docs/creating-mods/#basic-fields). Once you've configured the `.tkproj` file, right click the Project Folder in the Your Projects tab and choose `Package as TKCL`. Now you can share it however you'd like. Remember, in order to upload a `.tkcl` file on GameBanana, you have to put it inside of an archive first (`.zip`, `.7z`, `.rar`, etc).
