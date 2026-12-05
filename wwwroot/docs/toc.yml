@@ -6,6 +6,8 @@
   href: game-dump-guide/index.md
 - name: Simple Attribute Mod
   href: simple-attribute-mod/index.md
+- name: Simple Texture Mod
+  href: simple-texture-mod/index.md
 - name: Simple Sound Mod
   href: simple-sounds-guide/index.md
 - name: Resource Size Table Guide
