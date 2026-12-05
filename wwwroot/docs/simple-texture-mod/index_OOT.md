@@ -6,7 +6,7 @@ I've been creating mods for Zelda games since 2021. Across the various Zelda mod
 
 1. Legally acquired RomFS dump of Ocarina of Time
 2. [Visual Studio Code](https://code.visualstudio.com/download) (VS Code)
-3. [TKVSC](https://tkvsc.dev/docs/setup-guide/index.html)
+3. [TKVSC](https://tkvsc.dev/docs/setup-guide/index.html) v1.0.3 or above
 4. [TKVSC OOTNS2 Addon](https://gamebanana.com/tools/24818)
 
 

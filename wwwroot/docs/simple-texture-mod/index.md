@@ -6,7 +6,7 @@ I've been creating mods for Zelda games since 2021. Across the various Zelda mod
 
 1. Legally acquired [RomFS dump](https://tkvsc.dev/docs/game-dump-guide/index.html) of the game
 2. [Visual Studio Code](https://code.visualstudio.com/download) (VS Code)
-3. [TKVSC](https://tkvsc.dev/docs/setup-guide/index.html)
+3. [TKVSC](https://tkvsc.dev/docs/setup-guide/index.html) v1.0.3 or above
 4. [TKVSC TKMM-CLI Addon](https://github.com/TKVSC-Team/tkvsc-addons/releases/latest)
 
 In this guide, we will go through the process of creating a mod that changes the color of the Battery on Link's waist.
