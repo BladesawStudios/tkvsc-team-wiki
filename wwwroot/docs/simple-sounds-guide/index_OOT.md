@@ -6,7 +6,7 @@ Thie guide walks you through the process of creating a basic audio-replacement m
 
 1. Legally acquired RomFS dump of OOT
 2. [Visual Studio Code](https://code.visualstudio.com/download) (VS Code)
-3. [TKVSC](https://tkvsc.dev/docs/setup-guide/index.html)
+3. [TKVSC](https://tkvsc.dev/docs/setup-guide/index.html) v1.0.3 or higher
 4. [TKVSC OOTNS2 Addon](https://gamebanana.com/tools/24818)
 
 ## Steps
