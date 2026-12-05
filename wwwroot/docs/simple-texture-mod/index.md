@@ -14,10 +14,13 @@ I've been creating mods for Tears of the Kingdom (**TOTK**) since it first launc
     4b. OOT: [TKVSC OOTNS2 Addon](https://gamebanana.com/tools/24818)
 
 
-In this guide, we will go through the process of creating a mod that edits the colors of the tunics worn by the Kokiri. To start, create a new project.
+In this guide, we will go through the process of creating a mod that edits the colors of the tunics worn by the Kokiri. 
 
 
 ## Steps
+
+### 0. Project Setup
+Per the TKVSC setup guide, create a new project and set it as the active project.
 
 ### 1. Locate the Texture
 
@@ -45,22 +48,20 @@ Select a shape from the `Shapes` list to highlight it in the viewport. When you 
 
 <img src=https://raw.githubusercontent.com/BladesawStudios/tkvsc-team-wiki/refs/heads/main/wwwroot/docs/simple-texture-mod/mod_simpletexture_OOT_TextureList.png alt="A screenshot of the Textures tab of the BFRES viewer in TKVSC" width="70%"/>
 
-### 2. Modify the Attribute
+### 2. Modify the Texture
 
-In the `Your Projects` tab of TKVSC, add or create a new Project folder, then set it as the active project. Navigate to the `Game Dump` tab, and use the `Filter Archives...` searchbar to search for the name of each actor pack. you wish to modify. Since all of the Hylian set actors have `Armor_001` at the start of their name, we can search for that, and the relevant files will appear. Actor packs are generally located in `\Pack\Actor`, the reason the `UI` folder appears is because the UI icons are treated as archives, but it isn't needed for this mod. Next, we add `Armor_001_Head.pack.zs`, `Armor_001_Upper.pack.zs`, and `Armor_001_Lower.pack.zs` to the active mod project. You don't need to add `Armor_001_Head_B.pack.zs` for reasons that will be explained later on. Additionally, in the `\RSDB` folder, add the file beginning with `PouchActorInfo`.
+Return to the `Your Projects` tab, and navigate to the texture(s) you just added to the active project. Select one of them, and you should see a window resembling the one below:
 
-Head back to the `Your Projects` tab and navigate to the project you're working in. The files we added to the project should be in `romfs\Pack\Actor` within that folder, as shown below:\
-<img src="https://raw.githubusercontent.com/TKVSC-Team/totk-vscode/refs/heads/main/docs/tutorials/mod_simpleattribute/attribute_ProjectFileList.png" alt="A screenshot of TKVSC's Your Projects tab focusing on the files in the sample project." width="70%"/>\
-Click on the `.pack.zs` files to browse their contents. In each of them, the file we want to edit is located in `\Component\ArmorParam`. Open this file, and edit the value in the `BaseDefense` field. For the sake of making it a clear ingame difference, we'll change this value to 20. Make this change in each actor pack, and save each file:\
-<img src="https://raw.githubusercontent.com/TKVSC-Team/totk-vscode/refs/heads/main/docs/tutorials/mod_simpleattribute/attribute_ArmorParamEdit.png" alt="A screenshot of TKVSC's Your Projects tab focusing on the files in the sample project." width="70%"/>\
-*Due to TKVSC's Canonical Sync feature, several other actor packs will be pulled into your mod project when you save the files. This is normal, and is something TKVSC does automatically to save you time by preventing the need to edit the same file multiple times when their contents are identical in the vanilla game.*
+<img src=https://raw.githubusercontent.com/BladesawStudios/tkvsc-team-wiki/refs/heads/main/wwwroot/docs/simple-texture-mod/mod_simpletexture_OOT_TextureWindow_01.png alt="A screenshot of the Texture Editor in TKVSC, before replacing the texture" width="70%"/>
 
-In Tears of the Kingdom, the functional value of equipment (armors, weapons, shields, and bows) is separate from the label, so it's important to update the displayed value to clearly communicate to those using your mod what changes it makes. The labelled value is located in the `PouchActorInfo` file that we added to the mod project in Step 1.
+Note that the default preview size for textures is 256x256, however you can expand or revert this preview using the button in the top-left of the editor. If you'd like to make edits to the original texture, choose `Export Texture`. DDS is the required format for reimporting textures, it's recommended to use [NVIDIA Texture Tools](https://developer.nvidia.com/texture-tools-exporter) or a similar program to convert into this filetype. Ensure that when encoding the DDS, you use the same format as the `Format` field in the `Image Info` section of TKVSC's texture viewer. Once you've ready to replace the texture, choose `Import Texture`. The texture preview will update in real time once you've chosen the image to replace the texture with:
 
-Navigate to the `PouchActorInfo` file in your project folder, and search for the actor name of each of the 3 actors you copied in before. The field you'll want to edit here is `EquipmentPerformance`, which determines the number shown in the inventory when hovering over an item. Without changing thie value, the armor pieces would still each have 20 defense, but they would be labelled as having 3 defense.\
-<img src="https://raw.githubusercontent.com/TKVSC-Team/totk-vscode/refs/heads/main/docs/tutorials/mod_simpleattribute/attribute_RSDB.png" alt="A screenshot of TKVSC's Your Projects tab focusing on the files in the sample project." width="70%"/>
+<img src=https://raw.githubusercontent.com/BladesawStudios/tkvsc-team-wiki/refs/heads/main/wwwroot/docs/simple-texture-mod/mod_simpletexture_OOT_TextureWindow_02.png alt="A screenshot of the Texture Editor in TKVSC, after replacing the texture" width="70%"/>
 
-In `PouchActorInfo`, for the Hylian Hood mod that we're making, you'll also want to edit the `EquipmentPerformance` value for the actor `Armor_1152_Head`, which is the actor name for the unupgraded hood-down variant of the Hylian Hood. It's the only armor piece in the game that can be lowered or raised, so it's a special case in that regard.
+### 3. Resource Size Table
+Follow the [RESTBL Calculator Guide](https://gamebanana.com/tuts/20486) to generate a Resource Size Table for your mod.
 
-### 3. Package Mod for Distribution
-Click on the `.tkproj` file in your Project folder and fill in the fields with the relevant information on your mod. For a detailed explanation on the purpose of each field, please see the [TKMM Wiki](https://tkmm.org/docs/creating-mods/#basic-fields). Once you've configured the `.tkproj` file, right click it in the Your Projects tab and choose `Package as TKCL`. Now you can share it however you'd like. Remember, in order to upload a `.tkcl` file on GameBanana, you have to put it inside of an archive first (`.zip`, `.7z`, `.rar`, etc).
+
+Congratulations, your mod is now ready to test! Once you've confirmed your mod works ingame, share it on GameBanana!
+
+<img src=https://raw.githubusercontent.com/BladesawStudios/tkvsc-team-wiki/refs/heads/main/wwwroot/docs/simple-texture-mod/mod_simpletexture_OOT_Ingame.png alt="An ingame screenshot of the Dark Shop Owner Outfit mod" width="70%"/>
