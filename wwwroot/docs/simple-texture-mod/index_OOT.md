@@ -1,16 +1,16 @@
 # Making Your First Mod - Simple Texture Edit
 
-In this tutorial, I'll be walking through the steps on making a simple texture edit using the Tears of the Kingdom Visual Studio Code extension (**TKVSC**).
+I've been creating mods for Zelda games since 2021. Across the various Zelda modding communities, new users will often ask for recommendations on what makes a good first project. My response that they should make a simple mod that edits either a texture, an attribute, or a sound. In this tutorial, I'll be walking through the steps on making a simple texture edit using the Tears of the Kingdom Visual Studio Code extension (**TKVSC**).
 
 ## Requirements
 
-1. Legally acquired [RomFS dump](https://tkvsc.dev/docs/game-dump-guide/index.html) of the game
+1. Legally acquired RomFS dump of Ocarina of Time
 2. [Visual Studio Code](https://code.visualstudio.com/download) (VS Code)
 3. [TKVSC](https://tkvsc.dev/docs/setup-guide/index.html)
 4. [TKVSC OOTNS2 Addon](https://gamebanana.com/tools/24818)
 
 
-In this guide, we will go through the process of creating a mod that edits the colors of the tunic worn by the Kokiri Forest Shop Owner.
+In this guide, we will go through the process of creating a mod that changes the color of the tunic worn by the Kokiri Forest Shop Owner.
 
 ## Steps
 
@@ -51,6 +51,10 @@ Return to the `Your Projects` tab, and navigate to the texture(s) you just added
 Note that the default preview size for textures is 256x256, however you can expand or revert this preview using the button in the top-left of the editor. If you'd like to make edits to the original texture, choose `Export Texture`. DDS is the required format for reimporting textures, it's recommended to use [NVIDIA Texture Tools](https://developer.nvidia.com/texture-tools-exporter) or a similar program to convert into this filetype. Ensure that when encoding the DDS, you use the same format as the `Format` field in the `Image Info` section of TKVSC's texture viewer. Once you've ready to replace the texture, choose `Import Texture`. The texture preview will update in real time once you've chosen the image to replace the texture with:
 
 <img src="https://raw.githubusercontent.com/BladesawStudios/tkvsc-team-wiki/refs/heads/main/wwwroot/docs/simple-texture-mod/mod_simpletexture_OOT_TextureWindow_02.png" alt="A screenshot of the Texture Editor in TKVSC, after replacing the texture" width="70%"/>
+
+If you'd like to preview your modified texture on its model before testing it ingame, you can add the model to the same project as the custom texture. Then, from the `Your Projects` open the model to see your changes:
+
+<img src=https://raw.githubusercontent.com/BladesawStudios/tkvsc-team-wiki/refs/heads/main/wwwroot/docs/simple-texture-mod/mod_simpletexture_OOT_PreviewModified.png alt="BFRES viewer with the modified texture shown on the model" width="70%"/>
 
 ### 3. Resource Size Table
 Follow the [RESTBL Calculator Guide](https://gamebanana.com/tuts/20486) to generate a Resource Size Table for your mod.

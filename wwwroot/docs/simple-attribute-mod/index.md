@@ -1,6 +1,6 @@
 # Making Your First Mod - Simple Attribute Edit
 
-I've been creating mods for Tears of the Kingdom (**TOTK**) since it first launched in 2023. In the TOTK Modding Hub Discord server, new users will often ask for recommendations on what makes a good first project. My response is always that they should either make a simple texture edit or a simple attribute edit. In this tutorial, I'll be walking through the steps on making a simple attribute edit using the Tears of the Kingdom Visual Studio Code extension (**TKVSC**), and how to package it for release using the Tears of the Kingdom Mod Manager (**TKMM**) addon for TKVSC.
+I've been creating mods for Zelda games since 2021. Across the various Zelda modding communities, new users will often ask for recommendations on what makes a good first project. My response that they should make a simple mod that edits either a texture, an attribute, or a sound. In this tutorial, I'll be walking through the steps on making a simple texture edit using the Tears of the Kingdom Visual Studio Code extension (**TKVSC**), and how to package it for release using the Tears of the Kingdom Mod Manager (**TKMM**) addon for TKVSC.
 
 ## Requirements
 
