@@ -6,7 +6,7 @@ Thie guide walks you through the process of creating a basic audio-replacement m
 
 1. Legally acquired RomFS dump of OOT
 2. [Visual Studio Code](https://code.visualstudio.com/download) (VS Code)
-3. [TKVSC](https://tkvsc.dev/docs/setup-guide/index.html) v1.0.3 or higher
+3. [TKVSC](https://tkvsc.dev/docs/setup-guide/index.html) v1.0.3 or above
 4. [TKVSC OOTNS2 Addon](https://gamebanana.com/tools/24818)
 
 ## Steps
@@ -60,3 +60,6 @@ After saving in the loop editor (or choosing a file if you did not choose to use
 
 ### 3. Resource Size Table (RESTBL)
 Most mods require changes to the RESTBL. As a result, it is always encouraged to use the [RESTBL Calculator](https://gamebanana.com/tools/24830) tool before packaging and submitting your mod. [Click here](https://tkvsc.dev/docs/restbl-guide/index.html) for a guide on using the tool.
+
+### 4. Test and Package
+Lastly, test your mod ingame on an Emulator or modded Nintendo Switch 2 (preferred). Once you've confirmed that your mod works, share it on GameBanana!

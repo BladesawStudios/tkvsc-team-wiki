@@ -6,8 +6,8 @@ Thie guide walks you through the process of creating a basic audio-replacement m
 
 1. Legally acquired [RomFS dump](https://tkvsc.dev/docs/game-dump-guide/index.html) of TOTK
     * If creating a mod for another game, you instead need that game's RomFS dump instead of TOTK's
-2. [Visual Studio Code](https://code.visualstudio.com/download) (VS Code) v1.0.3 or higher
-3. [TKVSC](https://tkvsc.dev/docs/setup-guide/index.html)
+2. [Visual Studio Code](https://code.visualstudio.com/download) (VS Code)
+3. [TKVSC](https://tkvsc.dev/docs/setup-guide/index.html) v1.0.3 or above
 
 ## Steps
 ### 0. Backgound Information
