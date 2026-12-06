@@ -21,7 +21,7 @@ Per the TKVSC setup guide, create a new project and set it as the active project
 
 This step is a comprehensive guide on locating textures. If you already know which texture you need to modify, add it to the active project and skip to Step 2.
 
-In `\Pack\Actor\`, there are many files ending in `.pack.zs`. These are actor packs. They contain lots of information on . Generally speaking, they are named quite logically. Browse until you find the actor that 
+In `\Pack\Actor\`, there are many files ending in `.pack.zs`. These are actor packs. They contain lots of parameters about an actor, including specifying which model they use. Generally speaking, they are named quite logically. Browse until you find the actor that 
 
 When you've found the correct actor, click its name it to view the files inside of it. Open `\Component\ModelInfo`, then select the file inside of there. Its contents should look something like this:
 
