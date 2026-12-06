@@ -22,7 +22,7 @@ Per the TKVSC setup guide, create a new project and set it as the active project
 This step is a comprehensive guide on locating textures. If you already know which texture you need to modify, add it to the active project and skip to Step 2.
 
 
-In `\Pack\Actor\`, there are many files ending in `.pack.zs`. These are actor packs. They contain lots of parameters about an actor, including specifying which model they use. Generally speaking, they are named quite logically. Browse until you find the actor that 
+In `\Pack\Actor\`, there are many files ending in `.pack.zs`. These are actor packs. They contain lots of parameters about an actor, including specifying which model they use. Generally speaking, they are named quite logically. Browse until you find the actor that uses the model you'd like to change the texture for.
 
 When you've found the correct actor, click its name it to view the files inside of it. Open `\Component\ModelInfo`, then select the file inside of there. Its contents should look something like this:
 
@@ -39,7 +39,7 @@ Note that there may be an additional extension at the end of the filename, such 
 <img src=https://raw.githubusercontent.com/BladesawStudios/tkvsc-team-wiki/refs/heads/main/wwwroot/docs/simple-texture-mod/mod_simpletexture_BfresWindow.png alt="A screenshot of the Model file within TKVSC's file browser" width="70%"/>
 
 
-Select a shape from the `Shapes` list to highlight it in the viewport. When you determine the shape that uses the texture you want to edit, take note of the `Material` entry listed in the table below the `Shapes` list. For this example, I will be looking at `Mt_Cloth`. Once you know which materials are relevant to your mod, move to the Textures tab. By default, textures are grouped by their material, and those materials are sorted alphabetically. Locate each texture, then right click them and choose `Add to Active Project`.
+Select a shape from the `Shapes` list to highlight it in the viewport. When you determine the shape that uses the texture you want to edit, take note of the `Material` entry listed in the table below the `Shapes` list. For this example, I will be looking at `Mt_Main`. Once you know which materials are relevant to your mod, move to the Textures tab. By default, textures are grouped by their material, and those materials are sorted alphabetically. Locate each texture, then right click them and choose `Add to Active Project`.
 
 <img src=https://raw.githubusercontent.com/BladesawStudios/tkvsc-team-wiki/refs/heads/main/wwwroot/docs/simple-texture-mod/mod_simpletexture_TextureList.png alt="A screenshot of the Textures tab of the BFRES viewer in TKVSC" width="70%"/>
 
