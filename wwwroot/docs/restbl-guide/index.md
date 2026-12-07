@@ -8,6 +8,8 @@ Nintendo's modern game engine, in addition to some of their other engines, has a
 
 This file contains the hashed path of most files in the game and a size in bytes determining the memory allocated to them. If a file is too small or large compared to this number, the game may crash or freeze when launching or when that file attempts to load into memory. As a result, the community makes RESTBL Calculators, tools that read your mod's files and generate a Resource Size Table based on them. This tutorial walks you through using Bladesaw Studios' RESTBL Calculator.
 
+While this guide is mainly geared towards Mod Creators, if you plan to use multiple mods on an Emulator or a modded original hardware, you'll need to use the RESTBL Calculator to generate a Resource Size Table that accounts for changes made by *all* of the mods you're using.
+
 ## Prerequisites
 * [RESTBL Calculator](https://gamebanana.com/tools/24830)
 * A Windows, Linux, or MacOS device
